@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PTP Sample</string>
+    <string name="usb_permission_label">USB Device Access</string>
+    <string name="usb_permission_description">Allows the app to access USB cameras and devices</string>
+    <string name="initializing">Initializing...</string>
+    <string name="ptp_camera">PTP Camera</string>
+    <string name="captured_photos">Captured Photos</string>
+    <string name="capture">Capture</string>
+    <string name="live_view_off">Live View Off</string>
+    <string name="live_view_on">Live View On</string>
+    <string name="live_view">Live View</string>
+    <string name="es_logo">ES Logo</string>
+    <string name="photo">Photo</string>
+</resources>

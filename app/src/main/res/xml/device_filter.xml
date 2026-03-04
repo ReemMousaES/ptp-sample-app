@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB device filter for PTP cameras -->
+    <usb-device 
+        class="6" 
+        subclass="1" 
+        protocol="1" />
+    
+    <!-- Additional filter for Canon cameras specifically -->
+    <usb-device 
+        vendor-id="1455" />
+    
+    <!-- Additional filter for Nikon cameras -->
+    <usb-device 
+        vendor-id="1033" />
+    
+    <!-- Additional filter for Sony cameras -->
+    <usb-device 
+        vendor-id="1356" />
+    
+    <!-- Generic PTP device filter -->
+    <usb-device 
+        protocol="1" />
+</resources>
