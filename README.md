@@ -136,7 +136,7 @@ This sample app uses:
 ## Related
 
 - [es-ptp-camera Library](https://github.com/ReemMousaES/es-ptp-camera) - The main PTP camera library
-- [JitPack](https://jitpack.io/#/ReemMousaES/es-ptp-camera/v1.0.3) - Library releases
+- [JitPack](https://jitpack.io/#ReemMousaES/es-ptp-camera/v1.0.3) - Library releases
 
 ## License
 
